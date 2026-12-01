@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.10](https://github.com/grafana/gsm-api-go-client/compare/v0.3.9...v0.3.10) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* unify CODEOWNERS to @grafana/synthetic-monitoring-dev ([#174](https://github.com/grafana/gsm-api-go-client/issues/174)) ([57b9565](https://github.com/grafana/gsm-api-go-client/commit/57b95659139cfaf3aeed69accfeb3378b01c073e))
+* Update ghcr.io/grafana/grafana-build-tools Docker tag to v2.2.0 ([#173](https://github.com/grafana/gsm-api-go-client/issues/173)) ([6f3b069](https://github.com/grafana/gsm-api-go-client/commit/6f3b06994b1170a49ee95e4a24bc4ab3b2e3ff6a))
+
 ## [0.3.9](https://github.com/grafana/gsm-api-go-client/compare/v0.3.8...v0.3.9) (2026-11-17)
 
 
