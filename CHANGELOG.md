@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.11](https://github.com/grafana/gsm-api-go-client/compare/v0.3.10...v0.3.11) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** update grafana/shared-workflows/docker-build-push-image action to v1.0 ([#168](https://github.com/grafana/gsm-api-go-client/issues/168)) ([2ea8c5e](https://github.com/grafana/gsm-api-go-client/commit/2ea8c5e71705f1445310b494f3ec1c31693ce32d))
+* Update ghcr.io/grafana/grafana-build-tools Docker tag to v2.2.1 ([#177](https://github.com/grafana/gsm-api-go-client/issues/177)) ([2acdfba](https://github.com/grafana/gsm-api-go-client/commit/2acdfba7ac4d16098f355362cd35ee2a0ed154d0))
+
 ## [0.3.10](https://github.com/grafana/gsm-api-go-client/compare/v0.3.9...v0.3.10) (2026-12-01)
 
 
